@@ -1,7 +1,7 @@
 [project]
 name = "graph-manager"
 version = "0.1.0"
-description = "Add your description here"
+description = "Graph Manager - Service for generating and managing graph structures"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = []
